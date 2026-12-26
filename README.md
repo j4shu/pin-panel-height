@@ -6,7 +6,13 @@ or an editor tab changes, it shrinks the editor to its minimum height.
 
 ## Install
 
-1. Run `npm install`, then `./build.sh`.
+1. Download `pin-panel-height.vsix` from the
+   [latest release](https://github.com/j4shu/pin-panel-height/releases/latest), then run:
+
+   ```bash
+   code --install-extension pin-panel-height.vsix --force
+   ```
+
 2. The extension uses the proposed `terminalDimensions` API, so allow it in
    `~/.vscode/argv.json`:
 
@@ -15,6 +21,9 @@ or an editor tab changes, it shrinks the editor to its minimum height.
    ```
 
 3. Quit and reopen VS Code.
+
+To update, repeat step 1 and reload VS Code. To build and install from source instead,
+run `npm install`, then `./build.sh`.
 
 To pause the pin, disable the extension.
 
