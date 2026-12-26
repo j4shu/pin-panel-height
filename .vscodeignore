@@ -1,0 +1,8 @@
+.claude/**
+src/**
+.gitignore
+build.sh
+tsconfig.json
+**/*.map
+node_modules/**
+*.vsix
